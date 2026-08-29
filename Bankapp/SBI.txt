@@ -1,0 +1,9 @@
+SBI Bank
+
+
+rm -rf .git
+cd ..
+git switch Jdbcprojects
+git add .
+git commit -m "Added sbi Details.."
+git push
