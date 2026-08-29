@@ -1,0 +1,14 @@
+package vikrant.abc;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+public class App {
+
+    public static void main(String[] args) {
+        ApplicationContext context = new AnnotationConfigApplicationContext(Config.class);
+        Company com= context.getBean(Company.class);
+
+        com.show();
+    }
+}
