@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+
+    <bean id="college" class="vikrant.xmlbased.college">
+        <constructor-arg>
+            <value>VJTI</value>
+        </constructor-arg>
+        <constructor-arg>
+            <list>
+                <ref bean="student1" />
+                <ref bean="student2" />
+            </list>
+        </constructor-arg>
+    </bean>
+
+    <bean id="student1" class="vikrant.xmlbased.Student">
+
+        <constructor-arg>
+            <value>101</value>
+        </constructor-arg>
+
+        <constructor-arg>
+            <value>Ram</value>
+        </constructor-arg>
+        <constructor-arg>
+            <value>22</value>
+        </constructor-arg>
+        <constructor-arg>
+            <ref bean="address1" />
+        </constructor-arg>
+    </bean>
+
+    <bean id="student2" class="vikrant.xmlbased.Student">
+
+        <constructor-arg>
+            <value>102</value>
+        </constructor-arg>
+
+        <constructor-arg>
+            <value>Viraj</value>
+        </constructor-arg>
+        <constructor-arg>
+            <value>24</value>
+        </constructor-arg>
+        <constructor-arg>
+            <ref bean="address2" />
+        </constructor-arg>
+    </bean>
+
+
+    <bean id="address1" class="vikrant.xmlbased.Address">
+
+        <constructor-arg>
+            <value>400043</value>
+        </constructor-arg>
+        <constructor-arg>
+            <value>Mumbai</value>
+        </constructor-arg>
+
+    </bean>
+
+    <bean id="address2" class="vikrant.xmlbased.Address">
+        <constructor-arg>
+            <value>500059</value>
+        </constructor-arg>
+        <constructor-arg>
+            <value>Pune</value>
+        </constructor-arg>
+    </bean>
+
+
+</beans>
